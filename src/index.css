@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 350 30% 15%;
+
+    --card: 40 30% 99%;
+    --card-foreground: 350 30% 15%;
+
+    --popover: 40 30% 99%;
+    --popover-foreground: 350 30% 15%;
+
+    --primary: 350 60% 30%;
+    --primary-foreground: 40 30% 97%;
+
+    --secondary: 40 50% 90%;
+    --secondary-foreground: 350 30% 15%;
+
+    --muted: 40 25% 93%;
+    --muted-foreground: 350 10% 45%;
+
+    --accent: 42 80% 55%;
+    --accent-foreground: 350 30% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 350 60% 30%;
+
+    --radius: 0.625rem;
+
+    --gold: 42 80% 55%;
+    --gold-foreground: 350 30% 15%;
+    --burgundy: 350 60% 30%;
+    --burgundy-foreground: 40 30% 97%;
+    --ivory: 40 33% 97%;
+    --warm-cream: 40 50% 94%;
+
+    --sidebar-background: 350 30% 15%;
+    --sidebar-foreground: 40 30% 97%;
+    --sidebar-primary: 42 80% 55%;
+    --sidebar-primary-foreground: 350 30% 15%;
+    --sidebar-accent: 350 40% 22%;
+    --sidebar-accent-foreground: 40 30% 97%;
+    --sidebar-border: 350 25% 25%;
+    --sidebar-ring: 42 80% 55%;
+  }
+
+  .dark {
+    --background: 350 30% 8%;
+    --foreground: 40 30% 95%;
+
+    --card: 350 25% 12%;
+    --card-foreground: 40 30% 95%;
+
+    --popover: 350 25% 12%;
+    --popover-foreground: 40 30% 95%;
+
+    --primary: 42 80% 55%;
+    --primary-foreground: 350 30% 10%;
+
+    --secondary: 350 20% 18%;
+    --secondary-foreground: 40 30% 95%;
+
+    --muted: 350 15% 18%;
+    --muted-foreground: 40 15% 60%;
+
+    --accent: 42 70% 50%;
+    --accent-foreground: 350 30% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 15% 20%;
+    --input: 350 15% 20%;
+    --ring: 42 80% 55%;
+
+    --sidebar-background: 350 30% 6%;
+    --sidebar-foreground: 40 30% 95%;
+    --sidebar-primary: 42 80% 55%;
+    --sidebar-primary-foreground: 350 30% 10%;
+    --sidebar-accent: 350 20% 14%;
+    --sidebar-accent-foreground: 40 30% 95%;
+    --sidebar-border: 350 15% 15%;
+    --sidebar-ring: 42 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+/* Mandala decorative pattern */
+.mandala-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4a853' fill-opacity='0.06'%3E%3Cpath d='M30 30m-28 0a28 28 0 1 0 56 0a28 28 0 1 0-56 0M30 30m-20 0a20 20 0 1 0 40 0a20 20 0 1 0-40 0M30 30m-12 0a12 12 0 1 0 24 0a12 12 0 1 0-24 0'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
