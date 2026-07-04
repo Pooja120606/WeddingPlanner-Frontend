@@ -1,73 +1,149 @@
-# Welcome to your Lovable project
+# 💍 Wedding Planner Management System - Frontend
 
-## Project info
+A modern React frontend for the Wedding Planner Management System.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This application allows users to browse wedding packages, book vendors, manage bookings, authenticate securely, and provides separate dashboards for users, vendors, and administrators.
 
-## How can I edit this code?
+The frontend communicates with the Spring Boot REST API using Axios.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+# ✨ Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- User Registration & Login
+- JWT Authentication
+- Browse Wedding Packages
+- Vendor Listing
+- Booking Management
+- Gallery
+- User Dashboard
+- Vendor Dashboard
+- Admin Dashboard
+- Responsive UI
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+# 🛠 Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Frontend
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
 - React
-- shadcn-ui
+- TypeScript
+- Vite
 - Tailwind CSS
 
-## How can I deploy this project?
+### State Management
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+- React Context API
 
-## Can I connect a custom domain to my Lovable project?
+### Routing
 
-Yes, you can!
+- React Router DOM
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### API Communication
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Axios
+
+### Authentication
+
+- JWT Token
+
+### IDE
+
+- Visual Studio Code
+
+### Version Control
+
+- Git & GitHub
+
+---
+
+# 📁 Project Structure
+
+```
+src
+│
+├── assets
+├── components
+│     ├── ui
+│     ├── Navbar
+│     ├── Footer
+│
+├── contexts
+├── hooks
+├── integrations
+├── lib
+├── pages
+├── utils
+│
+├── App.tsx
+├── main.tsx
+```
+
+---
+
+# 🏗 System Architecture
+
+```
+React Frontend
+      │
+Axios HTTP Requests
+      │
+Spring Boot REST API
+      │
+MySQL Database
+```
+
+---
+
+# 📄 Main Pages
+
+| Page | Purpose |
+|------|----------|
+| Home | Landing Page |
+| Login/Register | Authentication |
+| Packages | Browse Packages |
+| Package Details | View Details |
+| Booking | Book Wedding Package |
+| Gallery | Wedding Gallery |
+| My Bookings | Booking History |
+| Vendor Dashboard | Vendor Management |
+| Admin Dashboard | Complete Admin Panel |
+
+---
+
+# 🔒 Security Features
+
+- JWT Authentication
+- Protected Routes
+- Role-Based Access
+- Secure API Communication
+
+---
+
+# 🚀 Future Enhancements
+
+- Online Payment Gateway
+- AI Wedding Recommendations
+- Live Chat
+- SMS Notifications
+- Email Notifications
+- Review & Ratings
+- Dark Mode
+
+---
+
+# 👩‍💻 Author
+
+**Pooja Enugandula**
+
+- B.Sc Information Technology
+- Aspiring Java Full Stack Developer
+
+LinkedIn:
+https://www.linkedin.com/in/pooja-enugandula/
+
+GitHub:
+https://github.com/Pooja120606
+
+⭐ If you like this project, consider giving it a star!
