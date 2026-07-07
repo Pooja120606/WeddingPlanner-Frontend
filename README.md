@@ -121,6 +121,35 @@ MySQL Database
 
 ---
 
+# ⚙ Local Development Setup
+
+## Prerequisites
+ - Node.js 18+
+ - npm
+ - VS Code
+
+## Clone
+
+git clone https://github.com/Pooja120606/WeddingPlanner-Frontend.git
+
+## Install
+
+npm install
+
+## Create
+
+.env
+
+VITE_API_URL=http://localhost:8080/api
+
+## Run
+
+npm run dev
+
+Runs on
+
+http://localhost:5173
+
 # 🚀 Future Enhancements
 
 - Online Payment Gateway
